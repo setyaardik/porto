@@ -14,6 +14,9 @@ dist-ssr
 
 # CV & dokumen pribadi
 CV_*.docx
+CV_*.pdf
+Portofolio_*.pdf
+*_Portfolio.pdf
 
 # Editor directories and files
 .vscode/*

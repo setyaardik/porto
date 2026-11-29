@@ -87,6 +87,17 @@ export const profile = {
       featured: true,
     },
     {
+      title: 'Kaya Nusantara',
+      description:
+        'Platform edukasi digital budaya Indonesia: jelajah budaya nusantara, ruang belajar interaktif, dan konten pembelajaran untuk mengenal serta melestarikan warisan bangsa.',
+      tech: ['Laravel', 'Tailwind CSS', 'MySQL'],
+      github: 'https://github.com/setyaardik/web-kayanusantara-klien-2-',
+      demo: 'https://kayanusantara.my.id',
+      image: '',
+      images: ['/karya/kayanusantara/1.png', '/karya/kayanusantara/2.png', '/karya/kayanusantara/3.png'],
+      featured: true,
+    },
+    {
       title: 'Simple LMS',
       description:
         'Backend Learning Management System sederhana: manajemen kursus, materi, tugas, dan penilaian belajar.',

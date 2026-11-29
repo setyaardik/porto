@@ -6,7 +6,7 @@ import ScrambleText from '../motion/ScrambleText'
 import Tilt from '../motion/Tilt'
 
 const stats = [
-  { to: 8, suffix: '+', label: 'proyek' },
+  { to: 10, suffix: '+', label: 'proyek' },
   { to: 10, suffix: '+', label: 'teknologi' },
 ]
 
