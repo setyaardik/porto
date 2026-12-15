@@ -35,7 +35,7 @@ function Hero() {
               className="mono text-xs uppercase text-muted flex items-center gap-3"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-lime animate-pulse-dot" />
-              &gt; [ fullstack developer — {profile.location} ]
+              &gt; [ fullstack developer ]
             </motion.div>
 
             <h1 className="mt-8 font-display font-bold tracking-tight leading-[1.02]">
@@ -106,7 +106,7 @@ function Hero() {
               className="mt-10 flex items-center gap-5 mono text-xs text-muted"
             >
               <span className="uppercase">
-                {profile.location} <span className="text-lime">/</span> fullstack developer
+                fullstack developer
               </span>
               <span className="flex items-center gap-3">
                 {[

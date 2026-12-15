@@ -2,7 +2,6 @@ export const profile = {
   name: 'Setya Ardi Kurniawan',
   shortName: 'Ardi',
   role: 'Fullstack Developer',
-  location: 'Tegal, Indonesia',
   email: 'setyaardikurniawan123@gmail.com',
   phone: '+62 877 1104 3628',
   linkedin: 'http://www.linkedin.com/in/setya-ardi-kurniawan-714563430',
